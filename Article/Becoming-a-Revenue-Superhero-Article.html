@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Becoming a Revenue Superhero: An AI-Powered Commercial Strategy | John Jimenez</title>
+    <meta name="description" content="A comprehensive guide to leveraging AI tools for revenue management in hospitality, presented by John Jimenez at Aimbridge Hospitality.">
+    <meta name="author" content="John Jimenez">
+    <style>
+        :root {
+            --primary-color: #1a1a2e;
+            --secondary-color: #16213e;
+            --accent-color: #e94560;
+            --accent-orange: #f39c12;
+            --text-color: #eee;
+            --text-muted: #aaa;
+            --card-bg: #0f0f1a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--text-color);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, rgba(233, 69, 96, 0.1) 0%, transparent 100%);
+            border-bottom: 1px solid rgba(233, 69, 96, 0.3);
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, var(--accent-color), var(--accent-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        header .subtitle {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        header .meta {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        header .meta strong {
+            color: var(--accent-orange);
+        }
+
+        /* Quick Navigation Links */
+        .quick-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(90deg, rgba(233, 69, 96, 0.1), rgba(243, 156, 18, 0.1));
+            border-radius: 12px;
+        }
+
+        .quick-links a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: var(--card-bg);
+            color: var(--text-color);
+            text-decoration: none;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .quick-links a:hover {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+
+        /* Presentation Embed */
+        .presentation-embed {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            text-align: center;
+            border: 1px solid rgba(233, 69, 96, 0.3);
+        }
+
+        .presentation-embed h2 {
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .presentation-embed p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .embed-container {
+            display: flex;
+            justify-content: center;
+        }
+
+        .embed-container iframe {
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            border-left: 4px solid var(--accent-orange);
+        }
+
+        .toc h2 {
+            color: var(--accent-orange);
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .toc ul {
+            list-style: none;
+        }
+
+        .toc li {
+            margin-bottom: 10px;
+        }
+
+        .toc a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .toc a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 60px;
+        }
+
+        .section-header {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .section-header h2 {
+            color: var(--accent-color);
+            font-size: 1.6rem;
+            margin-bottom: 5px;
+        }
+
+        .section-header .slide-info {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Slide Images */
+        .slide-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .slide-image {
+            flex: 1 1 calc(50% - 10px);
+            min-width: 280px;
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .slide-image:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .slide-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .slide-image.full-width {
+            flex: 1 1 100%;
+        }
+
+        .slide-caption {
+            padding: 10px 15px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            background: rgba(0,0,0,0.3);
+        }
+
+        /* Slide Summary Box */
+        .slide-summary {
+            background: rgba(243, 156, 18, 0.1);
+            border: 1px solid rgba(243, 156, 18, 0.3);
+            border-radius: 8px;
+            padding: 20px 25px;
+            margin-bottom: 25px;
+        }
+
+        .slide-summary h3 {
+            color: var(--accent-orange);
+            font-size: 1rem;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .slide-summary ul {
+            margin-left: 20px;
+        }
+
+        .slide-summary li {
+            margin-bottom: 8px;
+        }
+
+        /* Transcript Content */
+        .transcript {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 25px 30px;
+            margin-bottom: 20px;
+        }
+
+        .transcript h3 {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .transcript h3::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: var(--accent-color);
+            border-radius: 50%;
+        }
+
+        .transcript p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Key Quotes */
+        blockquote {
+            background: linear-gradient(90deg, rgba(233, 69, 96, 0.1), transparent);
+            border-left: 4px solid var(--accent-color);
+            padding: 20px 25px;
+            margin: 25px 0;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        blockquote cite {
+            display: block;
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: normal;
+        }
+
+        /* Principles Cards */
+        .principle-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-top: 3px solid var(--accent-orange);
+        }
+
+        .principle-card .number {
+            display: inline-block;
+            background: var(--accent-orange);
+            color: var(--primary-color);
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .principle-card h4 {
+            color: var(--accent-orange);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Tools Table */
+        .tools-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .tools-table th {
+            background: rgba(233, 69, 96, 0.2);
+            color: var(--accent-color);
+            padding: 15px;
+            text-align: left;
+        }
+
+        .tools-table td {
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .tools-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Call to Action */
+        .cta {
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-orange));
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .cta h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Influencers Section */
+        .influencers-section {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 2px solid rgba(233, 69, 96, 0.3);
+        }
+
+        .influencers-section > h2 {
+            text-align: center;
+            color: var(--accent-color);
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .influencers-section > p {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+        }
+
+        .influencer-category {
+            margin-bottom: 40px;
+        }
+
+        .influencer-category h3 {
+            color: var(--accent-orange);
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(243, 156, 18, 0.3);
+        }
+
+        .influencer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .influencer-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: all 0.3s;
+        }
+
+        .influencer-card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .influencer-card h4 {
+            color: var(--text-color);
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .influencer-card h4 .badge {
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: normal;
+        }
+
+        .influencer-card h4 .badge.new {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        .influencer-card .specialization {
+            color: var(--accent-orange);
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+        }
+
+        .influencer-card .subscribers {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+        }
+
+        .influencer-card .notable {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            font-style: italic;
+            margin-bottom: 12px;
+        }
+
+        .influencer-card a {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(233, 69, 96, 0.2);
+            color: var(--accent-color);
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+        }
+
+        .influencer-card a:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-muted);
+        }
+
+        footer a {
+            color: var(--accent-orange);
+            text-decoration: none;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.95);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 95%;
+            max-height: 95%;
+            border-radius: 8px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .section-header, .transcript, .slide-summary {
+                padding: 20px;
+            }
+
+            .slide-image {
+                flex: 1 1 100%;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+
+            .section-header, .transcript, .slide-summary, .principle-card, .toc {
+                background: #f5f5f5;
+                border-color: #333;
+            }
+
+            header h1 {
+                background: none;
+                -webkit-text-fill-color: #333;
+                color: #333;
+            }
+
+            .slide-image {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Becoming a Revenue Superhero</h1>
+            <p class="subtitle">An AI-Powered Commercial Strategy for Hospitality</p>
+            <p class="meta">
+                Presented by <strong>John Jimenez</strong><br>
+                Aimbridge Hospitality Revenue Managers Conference | January 2026
+            </p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Quick Navigation Links -->
+        <nav class="quick-links">
+            <a href="#presentation">Full Presentation</a>
+            <a href="#article">Article & Transcript</a>
+            <a href="#influencers">AI Influencers to Follow</a>
+        </nav>
+
+        <!-- Embedded Full Presentation -->
+        <div class="presentation-embed" id="presentation">
+            <h2>Watch the Full Presentation</h2>
+            <p>View the complete slide deck below, or scroll down for the detailed article with transcript.</p>
+            <div class="embed-container">
+                <iframe src="https://gamma.app/embed/83pdbd57og6n1ow" style="width: 700px; max-width: 100%; height: 450px" allow="fullscreen" title="Becoming a Revenue AN AI-Powered Commercial Strategy"></iframe>
+            </div>
+        </div>
+
+        <!-- Table of Contents -->
+        <nav class="toc" id="article">
+            <h2>In This Article</h2>
+            <ul>
+                <li><a href="#introduction">Introduction: The Superhero Dream</a></li>
+                <li><a href="#convergence">The Convergence of AI and Reality</a></li>
+                <li><a href="#crisis">Real-World Application: Crisis Management</a></li>
+                <li><a href="#principle1">Principle 1: Know Your Identity</a></li>
+                <li><a href="#principle2">Principle 2: Shift Your Mentality</a></li>
+                <li><a href="#principle3">Principle 3: Select the Right Tools</a></li>
+                <li><a href="#technical">Technical Foundations: Understanding AI</a></li>
+                <li><a href="#practical">Practical Applications in Revenue Management</a></li>
+                <li><a href="#future">The Future: Solutions Architects</a></li>
+            </ul>
+        </nav>
+
+        <!-- Introduction -->
+        <section id="introduction">
+            <div class="section-header">
+                <span class="slide-info">Slides 1-6</span>
+                <h2>The Superhero Dream</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_01.png" alt="Title Slide - Becoming a Revenue AN AI-Powered Commercial Strategy">
+                    <div class="slide-caption">Slide 1: Title - Becoming a Revenue AN AI-Powered Commercial Strategy</div>
+                </div>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_02.png" alt="Let's Start with a Question">
+                    <div class="slide-caption">Slide 2: Let's Start with a Question</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_03.png" alt="My Childhood Dream - Spider-Man">
+                    <div class="slide-caption">Slide 3: My Childhood Dream</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>From the Presentation</h3>
+                <p>I want you to take yourself back to when you were eleven or twelve years old. At that age, you know enough about the world to kind of have a vision of what you want to do. What did you want to be when you were thirteen years old?</p>
+
+                <p>What I wanted to be is essentially Spider-Man. I wanted to be a superhero when I was 12 or 13 years old. This was a time before YouTube, before Netflix, and I used to get up at 6 a.m. and watch Dragon Ball Z. My idea was, hey, you know what? I can be anything I want, and I wanted to be a superhero, in essence.</p>
+
+                <p>But as you start to grow up, you start to learn that despite how hard you work, you might not be able to accomplish things. I took martial arts thinking I could honestly shoot a fireball out of my hand. And I worked hard, I took Shotokan, I took karate. But then I realized, you know what? I can never shoot a fireball out of my hand.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_04.png" alt="My Childhood Dream - Batman and Gadgets">
+                    <div class="slide-caption">Slide 4: From Superpowers to Gadgets</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_05.png" alt="And Then ChatGPT">
+                    <div class="slide-caption">Slide 5: And Then ChatGPT</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>The Batman Phase</h3>
+                <p>So I settled for the next best thing. I wanted to be Batman. I wanted to have as many tech gadgets as possible and be a superhero by extending my capabilities. So I started collecting gadgets. In college, I was able to get a Palm Pilot, the Zire 71. This thing was the coolest gadget, because it was the first device where you had a camera in the palm of your hands.</p>
+
+                <p>I remember being in a geography class, and we had to draw a map of the Middle East and list all of the capitals. I was able to take out my Palm Pilot and ask my friend if I could take a picture of his map. If you rewind back to 2001, to do that was something that nobody thought of. This ability to capture information and process information started to seed in my workflow.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_06.png" alt="From Batman to Tony Stark">
+                    <div class="slide-caption">Slide 6: From Batman to Tony Stark - With generative AI, we can be Tony Stark</div>
+                </div>
+            </div>
+
+            <blockquote>
+                "I had a light bulb moment because I realized I can be a superhero. I can do more now with generative AI. And I don't have to be Batman. I could be Tony Stark. I no longer have to go and buy tools. I can create my own tools."
+            </blockquote>
+
+            <div class="transcript">
+                <h3>The Tony Stark Moment</h3>
+                <p>This generative component that AI brings is phenomenal because it opens up your capabilities. You're not reliant to the models or the things you can go out and buy, but you can start to create things. That's what I want to spend our time thinking about and talking about: How to go from being Batman to Tony Stark and have your own Jarvis.</p>
+            </div>
+        </section>
+
+        <!-- The Time is Now -->
+        <section id="convergence">
+            <div class="section-header">
+                <span class="slide-info">Slides 7-9</span>
+                <h2>The Convergence of AI and Reality</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_07.png" alt="The Time is Now">
+                    <div class="slide-caption">Slide 7: The Time is Now - The window is now</div>
+                </div>
+            </div>
+
+            <div class="slide-summary">
+                <h3>Key Slide Points</h3>
+                <ul>
+                    <li><strong>Exponential Growth:</strong> AI adoption isn't linear; it's accelerating rapidly</li>
+                    <li><strong>Shifting Behavior:</strong> Consumer search, booking, and personalization expectations are evolving</li>
+                    <li><strong>Lead or Follow:</strong> Early adopters will gain a significant competitive edge</li>
+                </ul>
+            </div>
+
+            <div class="transcript">
+                <h3>From the Presentation</h3>
+                <p>We live in an interesting age because things are moving so quickly. And things are happening at a hyper exponential rate, not a linear rate. For most of us who grew up in the 90s, we're used to kind of progressive iterations of technology. But with the way Gen AI is developing, it's hyperlinear and it's exponential in nature.</p>
+
+                <p>Consumers are also changing their behavior. They're using it in their search, they're using it in their booking process, they're using it for their own personal exploration. There's an epistemological shift in terms of where people are getting their information.</p>
+
+                <p>Before we were very reliant on search engines. We would go into Google, type in what we want, we've been trained to use keywords, and then we would get 10 blue links. We would read those links and then process that and come up with our own conclusions.</p>
+
+                <p>What LLMs are doing now is still providing us information, but it's actually reading those 10 blue links, reading those pages, and then providing you a summary of it and then giving you references. The ability to process information gets accelerated with LLMs, and this is being adopted by consumers now on the fly.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_08.png" alt="Rokid AI Glasses">
+                    <div class="slide-caption">Slide 8: Rokid AI Glasses - Live translation and transcription capabilities</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>Wearable AI: A Live Example</h3>
+                <p>I'm wearing Rokid glasses. They do live translation. What you see was an event I attended for my partner's grandmother's 100th day celebration. It was a Buddhist celebration. I'm not Buddhist, I don't speak Vietnamese, I'm Filipino. But these glasses gave me real-time translation and transcription.</p>
+
+                <p>The ability for AI glasses, or really AI, is to give you actionable information that's contextual, that's relevant for your moment. The people that have that can make quicker decisions and they can deliver results quicker.</p>
+            </div>
+
+            <blockquote>
+                "Technology is converging in our real world in convenient ways and expanding our capabilities. I didn't realize this, but these are literally Tony Stark glasses that I get to walk around with and they're multimodal."
+            </blockquote>
+        </section>
+
+        <!-- Crisis Management -->
+        <section id="crisis">
+            <div class="section-header">
+                <span class="slide-info">Slides 10-12</span>
+                <h2>Real-World Application: Crisis Management</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_10.png" alt="Crisis Management - A Superhero Moment">
+                    <div class="slide-caption">Slide 10: Crisis Management - The Minneapolis Incident</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_11.png" alt="AI-Powered Crisis Management Flow">
+                    <div class="slide-caption">Slide 11: AI-Powered Crisis Management Flow</div>
+                </div>
+            </div>
+
+            <div class="slide-summary">
+                <h3>AI-Powered Crisis Management Process</h3>
+                <ul>
+                    <li><strong>1. Gather:</strong> Multi-source data collection - verbal, video, photos, social media, sensors</li>
+                    <li><strong>2. Curate & Distill:</strong> AI core processes - filtering, pattern recognition, sentiment analysis, summarization</li>
+                    <li><strong>3. Report:</strong> Stakeholder communication - executive leadership, field operations, public information</li>
+                </ul>
+            </div>
+
+            <div class="transcript">
+                <h3>The Minneapolis Incident</h3>
+                <p>I want to tell you a story. We have a Homewood Suites in Minneapolis. What happened is people checked in that worked for a certain department that's not very popular right now in the country. Our staff told somebody. And then there were protests that started to fire up at our hotel.</p>
+
+                <p>I'm not in security, I'm not in operations, I'm just a marketing guy, a revenue guy, but I was the guy in Minnesota, so they sent me up there to see what I could do. Originally we thought the protest was going to be 20, 30 people, because in Minnesota it's like negative 15 degrees at times.</p>
+
+                <p>That night comes where the protest happens and 20 people gather outside of our hotel. There's just three of us on site. 30 minutes later, 20 people turn into 40 people. Forty people turn into a hundred people. A hundred people ended up turning to two hundred and forty people protesting outside the hotel.</p>
+
+                <p>They started to march around the hotel. They were standing in front of the hotel door, preventing guests from coming in. Banging pots. It quickly escalated.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_12.png" alt="Today, You Can Become a Revenue Superhero">
+                    <div class="slide-caption">Slide 12: Today, You Can Become a Revenue Superhero</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>AI-Powered Response</h3>
+                <p>I used a device called Fieldy. It's basically a live transcriber of information. I was able to use this device to gather our planning session, to document what happened throughout the day.</p>
+
+                <p>I used Perplexity to search real-time information about what's happening in that area. So it gave us intel. Using artificial intelligence, we were able to gather our conversations. I was able to articulate to my device on the fly what was happening. I was able to take pictures, use tools to scrape social media to identify what posts are out there, if there's any future protests happening.</p>
+
+                <p>Using Claude Code, we were able to curate all that information and generate a real-time incident report and send it to our stakeholders.</p>
+            </div>
+
+            <blockquote>
+                "The power to take multiple forms of information and curate into digestible formats that is actionable brings a lot of significant value in a given situation. I wasn't a superhero in that area but I was able to gather information and create value in the moment of crisis."
+            </blockquote>
+        </section>
+
+        <!-- Three Principles Overview -->
+        <section>
+            <div class="section-header">
+                <span class="slide-info">Slide 13</span>
+                <h2>Three Principles to Become a Revenue Superhero</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_13.png" alt="Three Principles to Become a Revenue Superhero">
+                    <div class="slide-caption">Slide 13: Three Principles Overview</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Principle 1 -->
+        <section id="principle1">
+            <div class="section-header">
+                <span class="slide-info">Slides 14-16</span>
+                <h2>Principle 1: Know Your Identity</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_14.png" alt="Know Your Identity - Know Your Why">
+                    <div class="slide-caption">Slide 14: Know Your Identity (Know Your Why)</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_15.png" alt="The Hero's Path">
+                    <div class="slide-caption">Slide 15: The Hero's Path - Identity & Purpose Fueling Resilience</div>
+                </div>
+            </div>
+
+            <div class="principle-card">
+                <span class="number">1</span>
+                <h4>Know Your Identity (Know Your Why)</h4>
+                <ul>
+                    <li><strong>Who are you?</strong> A Revenue Manager, A Commercial Leader, A Marketer</li>
+                    <li><strong>What problem are you trying to solve?</strong> Revenue managers optimize the total hotel asset</li>
+                    <li><strong>What is your unique value proposition?</strong> How will you solve this problem like no one else?</li>
+                </ul>
+            </div>
+
+            <div class="transcript">
+                <h3>From the Presentation</h3>
+                <p>Knowing your identity is critical in today's modern age. I've had conversations with my son lately where I hear him talking to his friend saying, "is that AI or is this AI?" It's really hard to distinguish. Our kids are wrestling with what is reality in essence.</p>
+
+                <p>Even today, I get distracted. ChatGPT released this feature. Perplexity released this feature. Claude released this feature. There's so much information that you can quickly get overloaded and you can quickly get lost.</p>
+
+                <p>In order to harness the power of artificial intelligence and LLMs, you have to know who you are, what problem you're trying to solve, and how you're going to solve it in a unique way. This is a critical ideological formation that you have to develop on your own. If you don't do this, you can quickly get distracted.</p>
+
+                <p>Our society and our functions reward specialists. Generalists are great, but when you're in trouble, you call a specialist in. You have to know what your specialty is and how to integrate artificial intelligence into your specialty.</p>
+            </div>
+
+            <blockquote>
+                "AI amplifies your identity - it doesn't replace it."
+            </blockquote>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_16.png" alt="My AI-Powered Productivity Workflow">
+                    <div class="slide-caption">Slide 16: My AI-Powered Productivity Workflow with daily coaching</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>Personal Example: AI Productivity Coach</h3>
+                <p>I have a system that uses science-based practices that I've curated from Andrew Huberman and several other podcasts. I trained this model to analyze my day as I feed it, and it gives me live feedback. It almost acts like a coach, saying, "Hey John, you said you were gonna work on this presentation, but you delayed it and procrastinated, you really should do it at this time" because it knows my schedule.</p>
+
+                <p>It gives me this live feedback. It's not a real person, but it's a system that helps me guide my ADHD brain that goes left, right, so on and so forth. This is an example of solidifying your identity.</p>
+            </div>
+        </section>
+
+        <!-- Principle 2 -->
+        <section id="principle2">
+            <div class="section-header">
+                <span class="slide-info">Slides 17-18</span>
+                <h2>Principle 2: Shift Your Mentality</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_17.png" alt="Shift Your Mentality">
+                    <div class="slide-caption">Slide 17: Shift Your Mentality - Spider-Man No More!</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_18.png" alt="Data Analysis Workflow Transformation">
+                    <div class="slide-caption">Slide 18: Data Analysis Workflow Transformation</div>
+                </div>
+            </div>
+
+            <div class="principle-card">
+                <span class="number">2</span>
+                <h4>Shift Your Mentality</h4>
+                <p>The way we've always done things isn't the only way. Every superhero initially resists their powers. Move from traditional approaches to AI-enhanced thinking.</p>
+            </div>
+
+            <div class="transcript">
+                <h3>From the Presentation</h3>
+                <p>For those of you that know the Spider-Man meta narrative, he got his powers, his uncle Ben died, he gave up on his powers, and then he realized he can use it for good. And maybe you've tried an LLM before and it didn't produce the results that you wanted. But persistence in that and changing the way you think can help you.</p>
+
+                <p>For instance, I'm trained in using Excel with pivot tables. Our organization uses tools like Tableau Prep where I put all the data in, create tables, join it, and then use Tableau Desktop to publish dashboards. We take in our STAR data feed, our Demand360 data feed and curate that information. That's my methodology, my training. That's what I was doing for a number of years.</p>
+
+                <p>But with the introduction of AI, you can now use Claude Code to write Python scripts to unpack reports and repackage those reports. It took me understanding what my workflow is and being willing to shift my mentality.</p>
+            </div>
+
+            <div class="slide-summary">
+                <h3>Workflow Transformation</h3>
+                <ul>
+                    <li><strong>Before:</strong> Data Prep in Excel (Pivot Tables) &rarr; Data Cleaning in Tableau Prep &rarr; Visualization in Tableau Desktop</li>
+                    <li><strong>After:</strong> AI Core (Models & LLMs) with Python scripting &rarr; Intelligent automation with Claude Code &rarr; Integrated insights and actionable outputs</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Principle 3 -->
+        <section id="principle3">
+            <div class="section-header">
+                <span class="slide-info">Slides 19-21</span>
+                <h2>Principle 3: Select the Right Tools</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_19.png" alt="Select the Right Tools">
+                    <div class="slide-caption">Slide 19: Select the Right Tools - AI is your co-pilot</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_20.png" alt="My Toolkit">
+                    <div class="slide-caption">Slide 20: My Toolkit - AI Tool Comparison</div>
+                </div>
+            </div>
+
+            <div class="principle-card">
+                <span class="number">3</span>
+                <h4>Select the Right Tools</h4>
+                <p>Not all tools are created equal. Match the tool to the workflow. You remain in the loop - the pilot analogy. AI is your co-pilot, but YOU make the decisions.</p>
+            </div>
+
+            <div class="transcript">
+                <h3>From the Presentation</h3>
+                <p>A lot of these LLMs have gotten so good that they're fairly comparable. The things that you can do in Google Gemini, you can do also in Copilot. Just be mindful of that.</p>
+
+                <p>For my own personal use and my own goals in life, I use ChatGPT as a workhorse. I just kind of throw a bunch of data on it. I opt out of the training model. I use Gemini because it's multimodal in nature. You can activate it and have it see the world around you. I use Perplexity for research, I use Claude for professional reasoning and also complex strategy. It's really good at digesting PDFs and even reading the charts on the PDFs. And I started to use Claude Code more and more for data analytics.</p>
+            </div>
+
+            <table class="tools-table">
+                <thead>
+                    <tr>
+                        <th>Tool</th>
+                        <th>Superpower</th>
+                        <th>Best For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ChatGPT</strong></td>
+                        <td>Workhorse, voice mode</td>
+                        <td>General tasks, brainstorming</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gemini</strong></td>
+                        <td>Multi-modal</td>
+                        <td>Visual tasks, real-time help</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Perplexity</strong></td>
+                        <td>Research with citations</td>
+                        <td>Market research, competitive intel</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Claude</strong></td>
+                        <td>Professional reasoning</td>
+                        <td>Complex analysis, strategy</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Claude Code</strong></td>
+                        <td>Data analyst power</td>
+                        <td>Data transformation, automation</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_21.png" alt="Your Superhero Foundation">
+                    <div class="slide-caption">Slide 21: Your Superhero Foundation - Defining Your Mission</div>
+                </div>
+            </div>
+
+            <blockquote>
+                "AI is your co-pilot, but YOU make the decisions."
+            </blockquote>
+        </section>
+
+        <!-- Technical Foundations -->
+        <section id="technical">
+            <div class="section-header">
+                <span class="slide-info">Slides 22-27</span>
+                <h2>Technical Foundations: Understanding AI</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_22.png" alt="The AI Value Proposition">
+                    <div class="slide-caption">Slide 22: The AI Value Proposition - Enhancement + Automation</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_23.png" alt="The 5-Step Workflow Framework">
+                    <div class="slide-caption">Slide 23: The 5-Step Workflow Framework</div>
+                </div>
+            </div>
+
+            <div class="slide-summary">
+                <h3>The AI Value Proposition</h3>
+                <ul>
+                    <li><strong>Enhancement:</strong> Additional capacity for research, curation, creation - Analyze 50 competitor rates in minutes, transform raw data into insights</li>
+                    <li><strong>Automation:</strong> Time savings through workflow automation - Auto-generate performance summaries, automate data transformation</li>
+                </ul>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_24.png" alt="How a Neural Network Sees a Nine">
+                    <div class="slide-caption">Slide 24: How a Neural Network "Sees" a Nine - From Pixels to Probability</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>How Neural Networks Work</h3>
+                <p>Understanding how neural networks work isn't critical, but it's important because similar to the way you relate to your partner or your son or daughter, you need to know how to speak their language, their love language. You have to speak the love language.</p>
+
+                <p>For neural networks, the way they work is that essentially they are layers within a computer. If you have an LLM, a large language model that's essentially a neural network, and neural networks are broken down into layers, and they're trained to do something specific.</p>
+
+                <p>For instance, when you give a neural network the number nine, it breaks that down. Maybe the first layer identifies the curvature of the nine. The second layer identifies the straight lines of a nine, and then it gives a statistical probability that it is a nine. The reason why you need to know this is because the way you structure your input into an LLM will have a large impact in the output.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_25.png" alt="Master the Prompt: 3 Components">
+                    <div class="slide-caption">Slide 25: Master the Prompt - 3 Components & ROSE Framework</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_26.png" alt="Master the Prompt Example">
+                    <div class="slide-caption">Slide 26: Practical Prompt Example</div>
+                </div>
+            </div>
+
+            <div class="slide-summary">
+                <h3>Master the Prompt: 3 Components</h3>
+                <ul>
+                    <li><strong>1. Clear Objective:</strong> State the primary goal to the LLM. Say what you want it to do and be very clear and use descriptive language.</li>
+                    <li><strong>2. Provide Context:</strong> Define input elements, background info, and audience. If giving it a STAR report, tell it that it's a STAR report for hotel XYZ for a given time period.</li>
+                    <li><strong>3. Expected Output:</strong> Clearly specify the desired format (table, list, summary). Be very descriptive about what you want out of it.</li>
+                </ul>
+            </div>
+
+            <div class="transcript">
+                <h3>The ROSE Framework</h3>
+                <p>I've used a ROSE framework before where you tell it the Role, the Objective, the Steps, and the Outcome. If it's easy for you to remember you can use that as well, but being very clear is the key.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_27.png" alt="Chat vs. Project vs. Agent">
+                    <div class="slide-caption">Slide 27: AI Interaction Modes - Chat vs. Project vs. Agents</div>
+                </div>
+            </div>
+
+            <div class="slide-summary">
+                <h3>Chat vs. Project vs. Agents</h3>
+                <ul>
+                    <li><strong>Chat:</strong> Single interactions, no memory, quick questions</li>
+                    <li><strong>Project:</strong> Memory + context, remembers preferences, ongoing work. Create projects for repeat tasks that save time.</li>
+                    <li><strong>Agents:</strong> Multi-step processes, can package multiple projects, execute multiple steps, and orchestrate each other</li>
+                </ul>
+            </div>
+
+            <div class="transcript">
+                <h3>Understanding the Difference</h3>
+                <p>The difference between a chat and a project is that projects have memory, context, and you continue to work with it. For instance, I produce a pace report using Python scripts and then I give that to a project that distills it and writes a memo for me. It's something I do on a regular basis, but because of the fact that I do it, I created a project to execute that task on a regular basis.</p>
+
+                <p>The difference between an agent and a project is that agents can package multiple projects and execute multiple steps, and they can even orchestrate each other.</p>
+            </div>
+        </section>
+
+        <!-- Practical Applications -->
+        <section id="practical">
+            <div class="section-header">
+                <span class="slide-info">Slides 28-40</span>
+                <h2>Practical Applications in Revenue Management</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_28.png" alt="Future Pace Report Data Transformation">
+                    <div class="slide-caption">Slide 28: Future-Paced Reporting with Claude Code</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_29.png" alt="Claude Project Example">
+                    <div class="slide-caption">Slide 29: Claude Project for Automated Memos</div>
+                </div>
+            </div>
+
+            <div class="slide-summary">
+                <h3>Example: Future Pace Reporting</h3>
+                <ul>
+                    <li>54 source reports from Demand360</li>
+                    <li>Python scripts via Claude Code process the data</li>
+                    <li>Output: Future pace model by month, by segment for 58 hotels</li>
+                    <li>As hotels are added, simply add them to the report export</li>
+                </ul>
+            </div>
+
+            <div class="transcript">
+                <h3>Automating Report Generation</h3>
+                <p>Using Claude Code, I was able to develop Python scripts that took 54 different reports that are exported from Demand 360 and curate that into a future pace model by month, by segment for 58 hotels. And as I add new hotels, all I have to do is add it to the report export. This saves a significant amount of time and gives you that capability to enhance your workflow and automate your workflow.</p>
+
+                <p>I took that spreadsheet and I used to just write the email telling the group what's happening from a trend perspective. Our negotiated is down, our group is up, here are the top 10 hotels to pay attention to. But because that's a repeat task, I was able to take a project and give it specific instructions saying when I give you this spreadsheet, look at this column, this column, pull out this data, and populate this memo.</p>
+
+                <p>It automates that workflow and saves you time. You have to proof it obviously and look at it, but that gives you the capability to take what would have maybe taken six hours or seven hours and reduce it to maybe two hours or an hour and a half, giving you more capacity to do more things.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_31.png" alt="Beyond the Chatbot - Integrations">
+                    <div class="slide-caption">Slide 31: Beyond the Chatbot - Advanced Integrations</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_32.png" alt="Beyond the Chatbot - Platform & Voice">
+                    <div class="slide-caption">Slide 32: Platform & MCP, Voice Mode</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>Agent Mode and Real-Time Research</h3>
+                <p>There are chatbots like ChatGPT that have something called agent mode. What agent mode does is it actually goes out to the internet and opens up a browser and pulls data.</p>
+
+                <p>The difference between asking ChatGPT "which hotels are running Expedia promotions in my market" and opening up agent mode is that when you ask the chat, it will reference historical information that is scraped. Agent mode will go live dynamically to the site. So it's more current and more real time. Agents have the capability to do real-time research.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_33.png" alt="Gemini Multi-Modal - Phone Camera">
+                    <div class="slide-caption">Slide 33: Multi-Modal Powerhouse - Real-World Interaction</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_34.png" alt="Gemini Desktop Analysis">
+                    <div class="slide-caption">Slide 34: Google Gemini Live for Desktop Analysis</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>New Booking Channels</h3>
+                <p>When ChatGPT released its app platform, naturally Booking.com, Expedia, and TripAdvisor released apps. If you go into ChatGPT now and you click on the plus button and click on the app, you can see Expedia and you can plan a trip through that within the ChatGPT environment.</p>
+
+                <p>What that has done is created an additional booking path now that we have to contend with, which could be problematic, but adds convenience to the consumer because they don't have to do as much hard work.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_35.png" alt="Gemini Image Editing">
+                    <div class="slide-caption">Slide 35: Creative Visuals - AI Image Editing</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_36.png" alt="NotebookLM - Curated Content">
+                    <div class="slide-caption">Slide 36: NotebookLM - Transform Research into Podcasts</div>
+                </div>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_37.png" alt="Build Landing Pages">
+                    <div class="slide-caption">Slide 37: Build Landing Pages with AI</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_38.png" alt="Perplexity AI-Powered Answer Engine">
+                    <div class="slide-caption">Slide 38: Perplexity - The AI-Powered Answer Engine</div>
+                </div>
+            </div>
+
+            <div class="slide-summary">
+                <h3>Additional AI Capabilities</h3>
+                <ul>
+                    <li><strong>Multimodal Interaction:</strong> Use camera to analyze real-world situations</li>
+                    <li><strong>Google AI Studio:</strong> Analyze websites from a UX perspective</li>
+                    <li><strong>Image Editing:</strong> Make brand-compliant photo changes without photographers</li>
+                    <li><strong>NotebookLM:</strong> Transform research papers into podcasts for easy consumption</li>
+                    <li><strong>Landing Page Generation:</strong> Create pages without expensive software</li>
+                    <li><strong>Room Type Analysis:</strong> Automated competitive analysis via Claude Code</li>
+                </ul>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_39.png" alt="My Go-To: Claude + Claude Code">
+                    <div class="slide-caption">Slide 39: My Go-To - Claude + Claude Code</div>
+                </div>
+                <div class="slide-image" onclick="openLightbox(this)">
+                    <img src="slides/slide_40.png" alt="Room Type Analysis Automation">
+                    <div class="slide-caption">Slide 40: Room Type Analysis Automation with Claude Code</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>Claude Code in Action</h3>
+                <p>Claude Code is my go-to because it's that agent capacity where it can perform a lot of these things in an automated fashion. Terminals on a Mac and also a PC is a way you can interface with Claude Code and you can give it instructions to perform room type analysis.</p>
+
+                <p>At the Noble Budget meeting, I kind of got bored, and as they were talking about different operational things that had nothing to do with revenue, I spun up Claude Code and started having it research room type analysis for our different hotels and just creating different spreadsheets and firing it off to the team to think about and consider. It has that capability and so much more as it continues to evolve and grow.</p>
+            </div>
+        </section>
+
+        <!-- Future -->
+        <section id="future">
+            <div class="section-header">
+                <span class="slide-info">Slides 41-42</span>
+                <h2>The Future: Superhero Solutions Architects</h2>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_41.png" alt="Start Here: Know Your Job">
+                    <div class="slide-caption">Slide 41: Start Here - Know Your Job</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>Getting Started</h3>
+                <p>Even now as you kind of think about how do I use this information - you can use Copilot and give it your job description and you can ask it what things should I be automating? And start to use it to help to ideate and also to discover what the capabilities are. You can lean on it.</p>
+            </div>
+
+            <div class="slide-gallery">
+                <div class="slide-image full-width" onclick="openLightbox(this)">
+                    <img src="slides/slide_42.png" alt="The Future of Work: Superhero Solutions Architects">
+                    <div class="slide-caption">Slide 42: The Future of Work - Superhero Solutions Architects</div>
+                </div>
+            </div>
+
+            <div class="transcript">
+                <h3>From the Presentation</h3>
+                <p>Just like revenue management has evolved over time - from front desk agents taking reservations, to call centers, to revenue managers putting rates into different systems, and now you're essentially strategists - our work is changing. We are still strategists, but now we have to be solution architects.</p>
+
+                <p>We're gonna have to take a step back and look at what systems are out there, how are they working, and how can we develop new systems with the introduction of artificial intelligence to either enhance or automate that process.</p>
+            </div>
+
+            <blockquote>
+                "The future skill that's gonna be in demand is designing these systems, not necessarily pushing the buttons."
+            </blockquote>
+
+            <div class="slide-summary">
+                <h3>New Skill Sets Required</h3>
+                <ul>
+                    <li><strong>Working with AI as Your Partner:</strong> Collaboration, not replacement</li>
+                    <li><strong>Mastering the Art of Prompting:</strong> Clear communication with AI systems</li>
+                    <li><strong>Orchestrating Multiple AI Agents:</strong> Managing complex automated workflows</li>
+                    <li><strong>Building Your Personal Utility Belt:</strong> Curating tools for your specific needs</li>
+                </ul>
+            </div>
+
+            <div class="transcript">
+                <h3>Final Advice</h3>
+                <p>You have to really understand how things are changing. Find a specialization that you're going to be the expert in and just double down on that. Don't get distracted with the new shiny object. Figure out what your path is.</p>
+
+                <p>Are you going to be the revenue strategist who can automate workflows that saves time and then be able to teach other people this task? Then double down on those skill sets. Or are you going to be the person who creates new software that solves problems that we're not aware of yet - these different pain points that can coach people who aren't revenue specialists on how to make better decisions?</p>
+
+                <p>Figure out what problem you're trying to solve and start to architect your solutions for that. Develop those skill sets, because you can be Tony Stark. You can be a superhero in today's age and augment your capabilities.</p>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <div class="cta">
+            <h2>Start Your Superhero Journey</h2>
+            <p><strong>Step 1:</strong> Upload your job description to an AI tool<br>
+            <strong>Step 2:</strong> Ask: "Help me identify what could be automated or enhanced"<br>
+            <strong>Step 3:</strong> Start exploring the possibilities</p>
+        </div>
+
+        <blockquote>
+            "AI will only replace those who don't learn to work WITH it."
+            <cite>- John Jimenez</cite>
+        </blockquote>
+
+        <blockquote>
+            "The future belongs to those who can architect solutions, not just execute tasks."
+            <cite>- John Jimenez</cite>
+        </blockquote>
+
+        <!-- AI Influencers Section -->
+        <section class="influencers-section" id="influencers">
+            <h2>AI Influencers to Follow</h2>
+            <p>YouTube channels I follow to stay current with AI developments and techniques</p>
+
+            <!-- Coding & Development -->
+            <div class="influencer-category">
+                <h3>Coding & Development</h3>
+                <div class="influencer-grid">
+                    <div class="influencer-card">
+                        <h4>Brian Casel</h4>
+                        <div class="specialization">AI-First Software Development, Claude Code, Full-Stack AI</div>
+                        <div class="subscribers">29.7K subscribers</div>
+                        <a href="https://www.youtube.com/@briancasel" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Leon van Zyl</h4>
+                        <div class="specialization">Advanced Claude Code Techniques, Programming Tutorials</div>
+                        <div class="subscribers">82.9K subscribers</div>
+                        <a href="https://www.youtube.com/@leonvanzyl" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Alex Finn</h4>
+                        <div class="specialization">Claude Code Workflows, Vibe Coding</div>
+                        <div class="subscribers">69.3K subscribers</div>
+                        <a href="https://www.youtube.com/@alexfinnofficial" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>AI with Avthar</h4>
+                        <div class="specialization">AI Coding Tools (Claude Code, Cursor, Replit, v0)</div>
+                        <div class="subscribers">13.5K subscribers</div>
+                        <a href="https://www.youtube.com/@avtharai" target="_blank">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Tools & Productivity -->
+            <div class="influencer-category">
+                <h3>AI Tools & Productivity</h3>
+                <div class="influencer-grid">
+                    <div class="influencer-card">
+                        <h4>AI LABS</h4>
+                        <div class="specialization">AI Tools for Coding, Full-Stack Applications, Web Development</div>
+                        <div class="subscribers">116K subscribers</div>
+                        <a href="https://www.youtube.com/@ailabs-393" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Matthew Berman <span class="badge new">NEW</span></h4>
+                        <div class="specialization">Comprehensive AI Coverage (ChatGPT, Claude, Generative AI, Open Source)</div>
+                        <div class="subscribers">536K subscribers</div>
+                        <div class="notable">Notable: Claude Cowork, AI tool reviews, AI tutorials</div>
+                        <a href="https://www.youtube.com/@matthew_berman" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Automate My Life</h4>
+                        <div class="specialization">ChatGPT for Coding and Task Automation</div>
+                        <div class="subscribers">22.8K subscribers</div>
+                        <a href="https://www.youtube.com/@automatemylife00" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Grace Leung</h4>
+                        <div class="specialization">AI Productivity Tools (NotebookLM, Gemini, AI Productivity)</div>
+                        <div class="subscribers">110K subscribers</div>
+                        <a href="https://www.youtube.com/@graceleungyl" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>The AI Advantage <span class="badge new">NEW</span></h4>
+                        <div class="specialization">Google Gemini Optimization, AI Tutorials</div>
+                        <div class="subscribers">413K subscribers</div>
+                        <div class="notable">Notable: "How to Get 10x Better Results with Google Gemini"</div>
+                        <a href="https://www.youtube.com/@aiadvantage" target="_blank">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Business Analytics & AI Strategy -->
+            <div class="influencer-category">
+                <h3>Business Analytics & AI Strategy</h3>
+                <div class="influencer-grid">
+                    <div class="influencer-card">
+                        <h4>Jeff Su</h4>
+                        <div class="specialization">AI Trends (Data-Backed), Productivity Tools, Business Applications</div>
+                        <div class="subscribers">1.59M subscribers</div>
+                        <div class="notable">Notable: "Top 6 AI Trends That Will Define 2026 (backed by data)"</div>
+                        <a href="https://www.youtube.com/@jeffsu" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Blazing Zebra</h4>
+                        <div class="specialization">AI & Business Strategy, Marketing AI Applications</div>
+                        <div class="subscribers">69.6K subscribers</div>
+                        <a href="https://www.youtube.com/@blazingzebra" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Andy Lo (Proxa)</h4>
+                        <div class="specialization">AI Automation Agency, Business Automation Solutions</div>
+                        <div class="subscribers">80.1K subscribers</div>
+                        <a href="https://www.youtube.com/@andylokc" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Andy Stapleton</h4>
+                        <div class="specialization">AI Tools for Academic & Professional Optimization</div>
+                        <div class="subscribers">355K subscribers</div>
+                        <a href="https://www.youtube.com/@andystapleton" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Tina Huang <span class="badge new">NEW</span></h4>
+                        <div class="specialization">AI Skills Roadmap, Career Development with AI, AI Bootcamps</div>
+                        <div class="subscribers">1.09M subscribers</div>
+                        <div class="notable">Notable: "Skills I'm Learning In 2026" - Complete AI Roadmap</div>
+                        <a href="https://www.youtube.com/@TinaHuang1" target="_blank">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Agents & Advanced Applications -->
+            <div class="influencer-category">
+                <h3>AI Agents & Advanced Applications</h3>
+                <div class="influencer-grid">
+                    <div class="influencer-card">
+                        <h4>Greg Isenberg <span class="badge new">NEW</span></h4>
+                        <div class="specialization">AI Agents (Ralph Wiggum Agent), Claude Code Agents, Startup Ideas</div>
+                        <div class="subscribers">523K subscribers</div>
+                        <div class="notable">Notable: "Ralph Wiggum" AI Agent for Claude Code/Amp development</div>
+                        <a href="https://www.youtube.com/@gregisenberg" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>AI Revolution</h4>
+                        <div class="specialization">AI Advancements, AI Media, Complex AI Concepts</div>
+                        <div class="subscribers">513K subscribers</div>
+                        <a href="https://www.youtube.com/@airevolutionx" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Jason Howell & AI Inside</h4>
+                        <div class="specialization">AI Tool Reviews, Gemini Personal Intelligence, AI Analysis</div>
+                        <div class="subscribers">50K+ subscribers</div>
+                        <a href="https://www.youtube.com/@jasonhowell" target="_blank">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Research & Education -->
+            <div class="influencer-category">
+                <h3>AI Research & Education</h3>
+                <div class="influencer-grid">
+                    <div class="influencer-card">
+                        <h4>AI Papers Academy</h4>
+                        <div class="specialization">Simplifying AI Papers, AI Research Education</div>
+                        <div class="subscribers">33.8K subscribers</div>
+                        <a href="https://www.youtube.com/@aipapersacademy" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Algorithmic Simplicity</h4>
+                        <div class="specialization">Algorithms, Machine Learning, Computer Science</div>
+                        <div class="subscribers">76.4K subscribers</div>
+                        <a href="https://www.youtube.com/@algorithmicsimplicity" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Peter Yang</h4>
+                        <div class="specialization">Claude Skills, AI Prompting Techniques</div>
+                        <div class="subscribers">49.1K subscribers</div>
+                        <a href="https://www.youtube.com/@PeterYangYT" target="_blank">Visit Channel</a>
+                    </div>
+                    <div class="influencer-card">
+                        <h4>Dylan Davis</h4>
+                        <div class="specialization">Claude Optimization, AI Tool Techniques, Advanced Prompting</div>
+                        <div class="subscribers">26.7K subscribers</div>
+                        <a href="https://www.youtube.com/@dylandavisAI" target="_blank">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emerging/Niche AI Creators -->
+            <div class="influencer-category">
+                <h3>Emerging/Niche AI Creators</h3>
+                <div class="influencer-grid">
+                    <div class="influencer-card">
+                        <h4>AutomaX_Studio <span class="badge new">NEW</span></h4>
+                        <div class="specialization">AI Automation, Education Technology, AI-Powered Scaling</div>
+                        <div class="subscribers">392 subscribers</div>
+                        <div class="notable">Notable: "Google's AI Will Make Textbooks OBSOLETE!"</div>
+                        <a href="https://www.youtube.com/@automax_studio" target="_blank">Visit Channel</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>John Jimenez</strong></p>
+            <p>Presented at Aimbridge Hospitality Revenue Managers Conference | January 2026</p>
+            <p style="margin-top: 20px; font-size: 0.85rem;">
+                This article combines the presentation slides with the live transcript.<br>
+                Click any slide image to view it in full size.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lightbox for full-size images -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size slide">
+    </div>
+
+    <script>
+        function openLightbox(element) {
+            const img = element.querySelector('img');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+
+        // Close lightbox with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>

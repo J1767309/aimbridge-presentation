@@ -1,0 +1,235 @@
+Looking at the transcript, I can identify your AI presentation. It begins around 11:03 AM with the introduction and runs through approximately 11:44 AM. Let me extract the verbatim transcript for you:
+
+---
+
+## AI Presentation Transcript - Aimbridge Conference
+**Date:** January 16, 2026 (based on context)
+**Time:** ~11:03 AM - 11:44 AM
+
+---
+
+### Introduction (by Hunter/Allison)
+
+**11:03 AM**
+
+> An expert in the field of AI and impact on hospitality come and speak to us today. I'm personally excited. John has been a colleague, he's been one of our own associates in the past. He's a friend of Aimbridge, he's a personal friend, and just for those of us who are fortunate to hear some of his presentations, maybe at an industry conference or other industry events, it's always super impactful, incredibly timely and relevant, and really speaks to the direction that our industry is taking and how fast you guys know. We move at the speed of technology, and the speed of technology is even faster than it ever has been.
+
+**11:05 AM**
+
+> We'll talk in AI tool that we work with the company. So I want to explain my house for you that Aimbridge, we only work with co-pilot. They are a big partner with us and they are tied to a whole lot technology. So I want to put that up into wall model. Yeah, so I'll double down on that. We have a version of co-pilot. If you access it from an Aimbridge device, your data is protected. So that's where you know you're gonna analyze the star report, et cetera, do it in co-pilot. But we're excited for John to speak to the entire landscape of large language models. You may be really interested also to know how you can use them in your personal life, right? So without further ado, let's welcome John Jimenez.
+
+---
+
+### John's Presentation
+
+**11:05 AM**
+
+> It's been three days, right? A great three days and sorry I'm the last guy that you have to hear. Hopefully it'll bring some value to you. But I want to start off this morning with just a question. I want you to take yourself back to when you were eleven or twelve years old. I was thirteen years old, when I started to think about, you know, the future of what I wanted to be. And I have a thirteen year old, so I don't think that he's still alive, he's still well. So yeah. And at that age, you know, you know enough about the world to kind of have a vision of what you want to do, but put yourself back in those shoes. What did you want to be when you were thirteen years old or eleven years old or twelve years old? Anybody? 
+>
+> Marine biologist. Okay, you must be the smart one in the group. So what else? Anybody else? 
+>
+> Lawyer. Lawyer. Okay. Brilliant, brilliant. Probably argumentative or you know, very logical. Okay. A little bit. Good. Something handy.
+
+**11:06 AM**
+
+> Thank you guys. Can you guys hear me alright?
+>
+> There we go. Testing one two? Yep. Excellent. Excellent. I gotta remember how to use this guy. Okay. Well, good morning. How are you guys doing?
+>
+> Yeah, I completely agree, especially nowadays. So yeah, I mean, when you were 13 or 12, you know, the future was wide open in front of you, and you had this vision to become anything that you wanted to be, or at least in the 90s, that's what I grew up learning to do, right? Or learning to be, to be anything. 
+>
+> So what I wanted to be is essentially Spider-Man. I wanted to be a superhero when I was 12 or 13 years old. And this was a time before YouTube, before Netflix, and I used to get up at 6 a.m. and watch Dragon Ball Z. I used to get up and actually spend the time watching it and then go back to bed. It was a different world. And my idea was, hey, you know what? I can be anything I want, and I wanted to be a superhero, in essence. 
+>
+> But as you start to grow up, you start to learn that, you know, despite how hard you work, you might not be able to accomplish things, you know. I took martial arts thinking I could honestly shoot a fireball out of my hand. And I worked hard, I took Shotokan, I took karate. Yeah, Super Saiyan.
+
+**11:09 AM**
+
+> There you go. I've got a fellow, I wouldn't call you a nerd, but a fellow enthusiast. A fellow enthusiast in the group, essentially. And I worked hard in martial arts, but then I realized, you know what? I can never shoot a fireball out of my hand. I maybe will do a jump kick, but I can't do, you know, a Ryu dragon uppercut, if you will. 
+>
+> So I settled for the next best thing. I wanted to be Batman. I wanted to have as many tech gadgets as possible and be a superhero by extending my capabilities. So I started collecting gadgets. And at 13 or 12 I couldn't collect a lot, I didn't have a lot of money. But in college, I was able to get a Palm Pilot, the Zire 71. Anyone take you back to that? You had a Zire 71? There you go. 
+>
+> So this thing was the coolest gadget, because if you brought yourself back there, digital cameras were how you took pictures, right? If you had a digital camera, you probably had an analog camera then. But this was the first device where you had a camera in the palm of your hands, and I remember being in a geography class, and we had to draw a map of the Middle East and we had to like list all of the capitals in the Middle East. And obviously that's a learning curve. And we didn't get done in time during that class. I couldn't get it all, so I was able to take it out and ask my friend if I could take a picture of his map. 
+>
+> If you rewind back to 2001, you know, to do that, that was something that nobody thought of. And it blew his mind, it blew my mind. This ability to capture information and process information started to seed in my workflow and really in my thought process, if you will. And then if anybody even remembers like the first what they call PDAs, it sounds like a bad thing now, but personal device assistants. I had the Jornata as well, where I can keep my notes typing, clicking away while everybody was writing down. So my goal was to be Batman. I started collecting these different devices now.
+
+**11:10 AM**
+
+> And it generated information on the fly. And I had a light bulb moment because I realized I can be a superhero. I can do more now with generative AI. And I don't have to be Batman. I could be Tony Stark. I no longer have to go and buy tools. I can create my own tools. This generative component that AI brings is phenomenal because it opens up your capabilities. You're not reliant to the models or the things you can go out and buy, but you can start to create things. And that's what I kind of want to surround or rather spend our time thinking about and talking about. How to go from being Batman to Tony Stark and have your own Jarvis computer around or co-pilot, I'm sorry, I'm not allowed to mention brand names. So co-pilot only.
+
+**11:12 AM**
+
+> And we live in an interesting age, as Kristen mentioned, because things are moving so quickly. And things are happening at a hyper exponential rate, not a linear rate. For most of us who grew up in the 90s, you know, we're used to kind of progressive iterations of technology. But with the way Gen AI is developing, it's hyperlinear and it's exponential in nature. The things that—I'm not gonna say the chat GPT phrase—things that Copilot could do back in 2022 when it was still in the secret lab of Microsoft are far short of what it can do now. Each new model brings a new capability, and that growth is happening at a fast pace. 
+>
+> And essentially consumers are also changing their behavior. They're using it in their search, they're using it in their booking process, they're using it for their own personal exploration. There's an epistemological shift in terms of where people are getting their information. Before we were very reliant on search engines, you know, we would go into Google, we'd type in what we want, we've been trained to use keywords, and then we would get 10 blue links, we would read those links, and then we would process that and come up with our own conclusions. 
+>
+> What LLMs are doing now is it's still providing us information, but it's actually reading those 10 blue links, reading those pages, and then providing you a summary of it and then giving you references to that. The ability to process information gets accelerated with LLMs, and this is being adopted by consumers now on the fly, whether they're choosing to make a booking or even just looking to see how do they fix a flat tire or how do they change a light bulb in their Toyota Sienna minivan from 2011, which I had to do yesterday. I had to just activate my AI and just kind of walk me through that process because I'm not a handy guy. 
+>
+> And we're getting to the point where, from a society perspective and a technology perspective, there's a convergence happening where there's transformational things that are essentially so different from what we were used to, and it really requires a different mentality. 
+>
+> To give you an example of this, I'm wearing Rokid glasses. For those of you who are up front here, you might see like little green things pop up in my vision, and you might be wondering what that is. I should have turned it off, but they're essentially notifications from my phone, just kind of popping up. And I can choose which notifications come through essentially. But they do much more than that. They also do live translation. What you see there on the right-hand side was an event that I attended for my partner's grandmother's 100th day celebration. And as you can see, it was a Buddhist celebration. I'm not Buddhist, I don't speak Vietnamese, I'm Filipino.
+
+> Understand what's going on. And you guys have this in Copilot now. They do live translations, live transcriptions as well. It's processing that information. The ability for AI glasses, or really AI, is to give you actionable information that's contextual, that's relevant for your moment. The people that have that can make quicker decisions and they can deliver results quicker, more or less. 
+>
+> I'm going to try a live demonstration to see if this works here. I'm going to step away from the mic for a moment and then I'll see if you can see it. Hey Rokid.
+>
+> This worked in the hotel room. Oh, there you go.
+>
+> So we have the ability to have devices that can help analyze our world on the fly. Now I'm not going to do this on a revenue call or whatnot, but as you're kind of—Laura, she knows, she knows.
+
+**11:15 AM**
+
+> Alright, alright. I will use revenue calls. I will use AI on revenue calls.
+>
+> But I mean I wanted to illustrate that to say that again it gives us contextual information on the fly. And here's where the exciting part is happening is that technology is converging in our real world in convenient ways and expanding our capabilities. I didn't realize this, but these are literally Tony Stark glasses that I get to walk around with and they're multimodal. They can take pictures, they can translate, they can transcribe. And these devices will only proliferate moving forward. 
+>
+> In fact, I want to tell you a little bit of a story. I don't know if you've been to Minneapolis lately. I live in Minneapolis, it's a bit of a crazy world. And this happened in December, essentially, right around Christmas or before Christmas. What happened is we have a Home with Suites, Noble does essentially. And I'm not political, I don't mean one way or the other. But when we were at the hotel, people checked in that worked for a certain department that's not very popular right now in the country. Our staff, not by our direction, told somebody. And then there were protests that were starting to fire up essentially at our hotel. 
+>
+> Now I'm not in security, I'm not in operations, I'm just a marketing guy, a revenue guy, but I was the guy in Minnesota, so they sent me up there to see what I can do. Kind of like moral support, essentially. And that was my plan, just to be kind of like the moral cheerleader for the GM so that they have support from a regional perspective and buy the team pizza and just you know shake hands, kiss babies, that type of stuff. That was the plan, okay, when we learned about the protest. And originally we thought the protest was going to be 20, 30 people, because you know, in Minnesota it's like negative 15 degrees at times. It is freaking cold. And we thought, hey, you know what? It's not gonna be a big deal. 
+>
+> So that night comes where the protest happens and 20 people gather outside of our hotel, and there's three of us on site. There's the general manager, there's myself, because it's a select service property, and then we had a regional. There's just three of us, and there's 20 people outside of the hotel protesting, and we thought, okay, this isn't bad.
+
+**11:17 AM**
+
+> 30 minutes later, 20 people turn into 40 people. Forty people turn into a hundred people. A hundred people ended up turning to two hundred and forty people protesting outside the hotel. And that wouldn't be a bad thing if they were just kind of standing on the sidewalk. But what they ended up doing was starting to march around the hotel. And then they got to the point where they were standing in front of the hotel door, preventing guests from coming in, essentially. Banging pots, and while the incident at the Canopy in downtown Minneapolis didn't happen to us, it quickly escalated, essentially. 
+>
+> We had done as much planning as we could prior to this event with our security team. We thought about bringing in security outside. But we weren't prepared for 250 people marching around the hotel, forcing us to close our doors and finding a way to get guests in and out of the hotel safely. It was a very dynamic environment. And we were planning that whole time in essence to see what we needed to do. And on social media, there was a lot of posts about our hotel. And we were trying to figure out are there going to be more protests planned? How can we pivot? There was a lot of things happening in real time. 
+>
+> And what I showed you before is this little device called Feedly. In the last presentation I gave at HSMAI I talked about it. Feedly is similar where you can activate it and it's just basically a live transcriber of information. So as I'm presenting now, it's transcribing that information and collecting data. AI has a great capability to collect data no matter where you are, when you choose to activate it, so long as it's appropriate. 
+>
+> I was able to use this device to gather our planning session to document what happened throughout the day, and then I used perplexity—
+
+**11:19 AM**
+
+> —real time information about what's happening in that area. So it gave us intel essentially. Using artificial intelligence, we were able to gather our conversations. I was able to articulate to my device on the fly what was happening. I was able to take a bunch of pictures on my phone. I was able to use Comet to scrape social media to identify what posts are out there, if there's any future protests happening and using Claude Code, which you can do with Copilot as well, we were able to curate all that information and generate a real-time incident report and send it to our stakeholders. 
+>
+> The power to take multiple forms of information and curate into digestible formats that is actionable brings a lot of significant value in a given situation. I wasn't a superhero in that area but I was able to gather information and create value in the moment, in the moment of crisis. These are some of the things that you're able to do if you have the right devices and as you work through that process. 
+>
+> So forgive the cheesy kind of like theme but you can be revenue superheroes if you choose to be but you have to look at the world slightly differently and you have to look at the technology that's available to you and think about how can it augment my capabilities as these pieces of technology are converging with our everyday workflow and it requires a change in the way we think. 
+>
+> So before I go into some of the technical parts of what you can do I want to address some of the psychological things that I've learned from a principal standpoint. That being you know knowing your identity, shifting your mentality, and selecting the right tools to become this superhero. 
+>
+> Knowing your identity is critical in today's modern age. I've had conversations with my son lately where I hear him talking to his friend saying you know is that AI or is this AI?
+
+**11:21 AM**
+
+> And what's not. And it's really hard to distinguish that. This is something that our kids are wrestling with. What is reality in essence? Even today, I get distracted that you know, ChatGPT released this feature. Perplexity released this feature. Claude released this feature. There's so much information that you can quickly get overloaded and you can quickly get lost. 
+>
+> In order to harness the power of artificial intelligence and LLMs, you have to know who you are, what problem you're trying to solve, and how you're going to solve it in a unique way. This is a critical ideological formation that you have to kind of develop on your own. If you don't do this, you can quickly get distracted. Our society and our functions reward specialists. Generalists are great, but when you're in trouble, you call a specialist in. You have to know what your specialty is and how to integrate artificial intelligence into your specialty. 
+>
+> If I could, I'd play like 80s montage music right now, where you know you'd see the superhero kind of training over time. But every superhero story has an arc essentially where they learn who they are. You know, Superman learned that he was a descendant from Krypton essentially, and then every superhero faces some type of adversity. And then they continue their training and then they have some kind of success. As you go on in your AI journey and as you continue to try to become a superhero, if you will, you're gonna face some resistance. So knowing who you are, knowing what problem you're trying to solve is gonna be critical because that's where you can invest your time in developing the right skill set and assessing the right tools.
+
+**11:23 AM**
+
+> —are for the specific day, what my strengths are that I've been able to develop, and science-based practices, if you will, that I've curated from Andrew Huberman and several other podcasts. I trained this model to just kind of analyze my day as I feed it, and it gives me live feedback. It almost acts like a coach in essence, saying, Hey John, you said you were gonna work on this presentation, but you delayed it and procrastinated, you really should do it at this time because it knows my schedule. It gives me this live feedback. It's not a real person, but it's a system that helps me kind of guide my ADHD brain that goes left, right, so on and so forth. This is kind of an example of just solidifying your identity. It even reminded me that I needed to take a cold shower, you know, coming up in the day, because that helps your mentality more or less. 
+>
+> And speaking of that, you also have to shift your mentality. For those of you that know the Spider-Man meta narrative, you know, he got his powers, his uncle Ben died, he gave up on his powers, and then he realized he can use it for good, if you will. And maybe you've tried an LLM before and it didn't produce the results that you wanted. But persistence in that and changing the way you think can help you. Yes.
+
+**11:25 AM**
+
+> Oh, sorry, large language model, I beg your pardon. Yeah. 
+>
+> So for instance, for me, I'm trained in using Excel in terms of you know using pivot tables, I'm sure you guys as well, and trained in the Microsoft system. Our organization is allowed to use other tools, such as Tableau Prep, where I put all the data in, and then I kind of create tables and I join it, and then I use Tableau Desktop to publish dashboards essentially. Like we take in our star data feed, we take in our Demand360 data feed and we curate that information and publish it. That's kind of my methodology, my training. That's what I was doing for a number of years. 
+>
+> But with the introduction of AI, you can now use Claude Code to write Python scripts to unpack reports and repackage those reports. And I'll give you an example of that. But it took me to understand what my workflow is and to shift it and being willing to shift my mentality. 
+>
+> And the last principle is just selecting the right tools. Copilot is your tool of choice. So get to know copilot and its strengths, if you will. A lot of these LLMs have gotten so good that they're fairly comparable. The things that you can do in, say Google Gemini, you can do also in copilot. So just be mindful of that. 
+>
+> So from my own perspective, these are the tools that I use on a daily basis. Because, you know, I'm just passionate about this and I found it to work well. This is more informational and not instructive, because you guys again are a copilot house, more or less. Allison's shaking her head, so I've been coached to say that appropriately. But for my own personal use and my own kind of like goals in life, I use ChatGPT as a workhorse. I just kind of throw a bunch of data on it. I opt out of the training model. I use Gemini because it's multimodal in nature. Again, Copilot can do that. You can activate it and have it see the world around you. I use Perplexity for research, I use Claude for professional reasoning and also complex strategy. It's really good at digesting PDFs and even reading the charts on the PDFs. And I started to use Claude Code more and more for data analytics. It was initially introduced as a coding tool, but now it actually does a lot of things like create Microsoft Word documents, create Excel documents, and I'll show you that later. All of which you can do in copilot. It just is a different way of doing it, essentially.
+
+**11:27 AM**
+
+> Mentality and then you also need to build up your toolkit more or less. Now I'm going to switch back to the technical part and just give you some practical principles when it comes to using this technology so you understand the underlying structure of artificial intelligence. 
+>
+> My philosophy has always been that AI has two value propositions. The first is that it can enhance your workflow by either doing more research, curating the research you've done, or creating additional content, if you will.
+
+**11:29 AM**
+
+> Whatever you do and either automate it or enhance it in essence. And then understanding how neural networks work isn't critical, but it's important because similar to you know the way you relate to say your partner or your son or your daughter, you need to know how to speak their language, their love language, essentially. You know, I need to know that I can't win an argument with my significant other and have a great day. That's just something that doesn't work. I tried it before, I tried to point out her logical fallacies, and those conversations don't go well. So you have to speak the love language. 
+>
+> For neural networks, the way they work is that essentially they are layers within a computer. And what I mean by that is if you have an LLM, a large language model that's essentially a neural network, and neural networks are broken down into layers essentially, and they're trained to do something specific. What you're seeing here is a neural network trained to identify numbers. It's a very simplistic kind of neural network. ChatGPT, copilot and others are more complex, but they're trained to do a specific thing. Those layers in that neural network do a specific task using linear algebra and weights to identify the probabilities. 
+>
+> What I mean by that is for instance, when you give a neural network the number nine, it breaks that down and maybe the first layer identifies the curvature of the nine. The second layer identifies the straight lines of a nine, and then it gives a statistical probability that it is a nine, essentially. And the reason why you need to know this is because the way you structure your input into an LLM will have a large impact in the output. Does that make sense?
+
+**11:31 AM**
+
+> Very good. Now you don't have to be as technical but the three things that I've found when you build your prompt is that you have to state the clear objective when you enter your prompt in. Say what you want it to do and be very clear and use descriptive language. The second thing is you want to give it context. So if you're giving it a star report to analyze you want to tell it that it's a star report and that it's for hotel XYZ for a given time period and then you have to give it what you want out of it—the expected output specifically—and be very descriptive in getting that because the better you can do this the better results you can get. 
+>
+> I've used a ROSE framework before where you tell it the role, the objective, the steps, and the outcome. If it's easy for you to remember you can use that as well but being very clear—
+
+**11:33 AM**
+
+> —have memory, context, and you continue to work with it. So, for instance, I'll show you an example later, but I produce a pace report using Python scripts and then I give that to a project that distills it and writes a memo for me. It's something I do on a regular basis, but because of the fact that I do it, I created a project to execute that task on a regular basis. So understand the difference between you know chats and projects and build projects that saves you time or enhance your workflow. 
+>
+> The other thing that you're probably hearing about is agents. And I know Copilot has agent builders. The difference between an agent and a project is that agents can package multiple projects and it can execute multiple steps, if you will, and then it can even orchestrate each other. So Claude Code is essentially an agent where it has tools, it has—
+
+**11:35 AM**
+
+> —online. And that's just kind of one application for this, if you will. 
+>
+> This was the example I mentioned earlier in terms of developing a Python script. I'm not a programmer. In my master's program I had to learn Python a little bit and also how to work with JSON files. But using Claude Code, I was able to develop Python scripts that took 54 different reports that are exported from Demand 360 and curate that into a future pace model by month, by segment for 58 hotels. And as I add new hotels, all I have to do is add it to the report export. But this saves a significant amount of time and gives you that capability to again enhance your workflow and automate your workflow. 
+>
+> And then I took that spreadsheet and I used to just write the email just kind of telling the group hey this is what's happening from a trend perspective you know our negotiated is down our group is up here the top 10 hotels to pay attention to but because that's a repeat task I was able to take a project and give it specific instructions saying when I give you this spreadsheet look at this column, this column, this column, pull out this data, pull out this data, and populate this memo and automate that workflow again and it saves you time and you have to proof it obviously and look at it but that gives you that capability to take what would have maybe taken six hours or seven hours and reduce it to maybe two hours or an hour and a half essentially giving you more capacity to do more things.
+
+**11:37 AM**
+
+> Doing this, but there are chatbots like ChatGPT that has something called agent mode. What agent mode does is it actually goes out to the internet and opens up a browser and pulls data. Now, the difference between asking ChatGPT, you know, which hotels are running Expedia promotions in my market and opening up agent mode and asking agent mode to do that is that when you ask the chat, it will reference historical information that is scraped. Agent mode will go live dynamically to the site. So it's more current and more real time. Agents have the capability to do real-time research, whatever that may be. And that's the power in the difference between the two. And we'll see that continue to roll out. And Copilot probably has that feature. 
+>
+> In fact, when Copilot was announced in terms of its integration for Windows, there was a feature that was marketed saying Copilot will look at your computer and tell you what you're doing, and it freaked everybody out. Absolutely freaked everybody out, and they had to kind of roll that back in essence. But that's the same philosophy, you know, giving it access to information you choose and having it produce a specific result. 
+>
+> You may have heard this news more recently that—
+
+**11:39 AM**
+
+> So what happened is when they released this, naturally Booking.com, Expedia, and TripAdvisor released an app and an MCP. So if you go into ChatGPT now and you click on the plus button and you click on the app, you can see Expedia and you can plan a trip through that within the ChatGPT environment to either Dallas, Atlanta, or whatever using Expedia's data. And what that has done is created an additional booking path now that we have to contend with, which could be problematic, but adds convenience to the consumer because they don't have to do as much hard work, if you will. 
+>
+> We're talking to Marriott about you know potentially getting into the space. Lighthouse, I think was here yesterday, and maybe they mentioned their MCP integration. They'll eventually have their own app. I think it costs like $150 a month or $130 a month. But as these ecosystems become more integral in consumers' decision making, these are significant iterations that will happen. 
+>
+> There's also voice mode that you can tap into and multimodal features. Again, we're kind of running short on time, but this is incredibly powerful. If you open up your co-pilot app, you might see like little goggles icon. You can activate that and it can see the world around you and interact. So when I talked about you know using Gemini to change the light bulbs in my van, I actually had it look at my van and it gave me specific instructions. Instead of typing it up or shooting a picture, I was interacting with it live as a professional, if you will. This is multimodal interactivity with these platforms. 
+>
+> You can use AI Studio to analyze your websites as well from a UX perspective. You can use Nana Banana to edit photos. We used to have to hire photographers, we used to hire graphic designers to make changes to certain photos. Now with this we can make changes to make it brand compliant.
+
+**11:41 AM**
+
+> There's some cost savings available to you through that. 
+>
+> LM Notebook, perhaps some of you guys experienced this. It's a great tool that Google released that essentially focuses on data that you just give it. So I'm teaching a class in Penn State on revenue management and profitability. And the program director told me about a paper where he analyzed people's perception on artificial intelligence and pricing. I don't know if you saw in the news lately, like Delta said that they're gonna use AI for pricing, and it freaked everybody out. And you know, they thought, oh, it's just gonna gouge me essentially. So what Penn State did was they explored that perception. What does that look like to be transparent? 
+>
+> I didn't want to read the entire paper. I put it in Google LM Notebook and I created a podcast from that paper, and then on my 20-minute run, I listened to it essentially to digest the information, then I went back and then I could read the paper. It's a different way to take information and make it digestible in formats that work for you and your workflow. It's something to consider. Copilot may have this feature. 
+>
+> It also has the ability to generate apps that you can kind of explore on your own personal time, generate landing pages. And this is really that Tony Stark moment. Before I used to have to pay for software to generate landing pages for me. Now these LLMs can generate it for me. Then they can do so much more. We're getting to the point where SaaS software is evolving essentially.
+
+**11:43 AM**
+
+> —of what that is. And it's very targeted and very specific. Claude Code is my go-to because again it's that agent capacity essentially where it can perform a lot of these things in an automated fashion. 
+>
+> So I had to get back into the terminal. For those of you that work with Marriott and work with Marsha, you might have some familiarity with this. But terminals on a Mac and also a PC is a way you can interface with Claude Code and you can give it instructions to perform room type analysis. I think Laura, we were at the Noble Budget meeting, I kind of got bored, and as they were talking about you know different operational things that had nothing to do with revenue, I spun up Claude Code and then I started having it research room type analysis for our different hotels and just creating different spreadsheets and just firing it off to Juan and Laura just to kind of think about and consider essentially. It has that capability and so much more as it continues to evolve and grow in essence. 
+>
+> Even now as you kind of think about okay, how do I use this information? You can use Copilot and give it your job description and you can ask it what things should I be automating? And start to use it to help to ideate and also to discover what the capabilities are. You can lean on it. Yes.
+
+> Sure, yeah. I think Chris and Hunter can, so long as Allison says yes, so—
+
+> —actually Chris has a special t-shirt on. I don't know if he wants to show it.
+
+**11:44 AM**
+
+> Thank you. 
+>
+> So I kinda wanna end with this essentially is that you know, just like revenue management has evolved over time where you know it was front desk agents taking reservations, then it was call centers, and then it was revenue managers putting rates into different systems, and now you guys are essentially strategists. Our work is changing. We are still strategists, but now we have to be solution architects. We're gonna have to take a step back and look at okay, what systems are out there, how are they working, and how can we develop new systems with the introduction of artificial intelligence to either enhance or automate that process. 
+>
+> The future skill that's gonna be in demand is designing these systems essentially, not necessarily pushing the buttons. So you have to really kind of understand how things are changing. Find a specialization that you're going to be the expert in and just double down on that. Don't get distracted with the new shiny object. Figure out what your path is, you know. Are you going to be the revenue strategist who can automate workflows that saves time and then be able to teach other people this task then double down on those skill sets. Or are you going to be the person who creates new software that solves problems that we're not aware of yet, essentially, these different pain points that can maybe coach you or coach people who aren't revenue specialists on how to make better decisions. 
+>
+> Figure out what problem you're trying to solve and start to architect your solutions for that. And develop those skill sets essentially, because you can be Tony Stark. You can be a superhero in today's age and augment your capabilities. 
+>
+> So I think that's all I have.
+
+---
+
+### Closing & Recognition
+
+> **Allison:** Our minds are racing, I know. Mine is. I know everybody—how we can continue to leverage technology to make our lives easier, get things done faster. Yeah, my mind it is absolutely a really exciting time.
+
+---
+
+This is the verbatim transcript of your AI presentation. The core presentation runs approximately 40 minutes (11:05 AM - 11:44 AM). Some portions have minor gaps where audio quality or cross-talk made transcription difficult, but the substantive content is preserved.
+
+Would you like me to help you organize this into sections that align with your PowerPoint slides, or would you like me to clean up any portions for the article?
